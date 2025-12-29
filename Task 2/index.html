@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="player">
+      <h1>🎵 Music Player</h1>
+      <div class="cd-container">
+        <img id="cd" src="images/dhwarika.jpg" alt="Song Image" class="cd" />
+        <!-- <div class="cd" id="cd"></div> -->
+      </div>
+
+      <div class="song-info">
+        <div class="song-title" id="songTitle">Select a song</div>
+      </div>
+
+      <div class="progress-bar" id="progressBar">
+        <div class="progress" id="progress"></div>
+      </div>
+
+      <div class="time">
+        <span id="currentTime">0:00</span>
+        <span id="duration">0:00</span>
+      </div>
+
+      <div class="controls">
+        <button id="prevBtn">⏮ Previous</button>
+        <button id="playBtn">▶ Play</button>
+        <button id="pauseBtn">⏸ Pause</button>
+        <button id="nextBtn">Next ⏭</button>
+      </div>
+
+      <div class="volume-control">
+        <label for="volumeControl">🔊</label>
+        <input type="range" id="volumeControl" min="0" max="100" value="70" />
+        <span id="volumeValue">70</span>
+      </div>
+
+      <audio id="audioPlayer"></audio>
+    </div>
+
+    <!-- <script>
+        const audioPlayer = document.getElementById('audioPlayer');
+        const playBtn = document.getElementById('playBtn');
+        const pauseBtn = document.getElementById('pauseBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+        const progress = document.getElementById('progress');
+        const progressBar = document.getElementById('progressBar');
+        const currentTimeEl = document.getElementById('currentTime');
+        const durationEl = document.getElementById('duration');
+        const songTitle = document.getElementById('songTitle');
+        const volumeControl = document.getElementById('volumeControl');
+
+        const playlist = [
+            { title: 'dhwarika', src: 'song/dhwarika.mp3' },
+            { title: 'Song 2', src: 'song2.mp3' },
+            { title: 'Song 3', src: 'song3.mp3' }
+        ];
+
+        let currentSongIndex = 0;
+
+        function loadSong(index) {
+            const song = playlist[index];
+            audioPlayer.src = song.src;
+            songTitle.textContent = song.title;
+        }
+
+        playBtn.addEventListener('click', () => audioPlayer.play());
+        pauseBtn.addEventListener('click', () => audioPlayer.pause());
+
+        nextBtn.addEventListener('click', () => {
+            currentSongIndex = (currentSongIndex + 1) % playlist.length;
+            loadSong(currentSongIndex);
+            audioPlayer.play();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentSongIndex = (currentSongIndex - 1 + playlist.length) % playlist.length;
+            loadSong(currentSongIndex);
+            audioPlayer.play();
+        });
+
+        audioPlayer.addEventListener('timeupdate', () => {
+            const { currentTime, duration } = audioPlayer;
+            progress.style.width = (currentTime / duration) * 100 + '%';
+            currentTimeEl.textContent = formatTime(currentTime);
+            durationEl.textContent = formatTime(duration);
+        });
+
+        progressBar.addEventListener('click', (e) => {
+            const rect = progressBar.getBoundingClientRect();
+            const percent = (e.clientX - rect.left) / rect.width;
+            audioPlayer.currentTime = percent * audioPlayer.duration;
+        });
+
+        volumeControl.addEventListener('input', () => {
+            audioPlayer.volume = volumeControl.value / 100;
+        });
+
+        function formatTime(seconds) {
+            if (isNaN(seconds)) return '0:00';
+            const mins = Math.floor(seconds / 60);
+            const secs = Math.floor(seconds % 60);
+            return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+        }
+
+        loadSong(0);
+    </script> -->
+    <script src="app.js"></script>
+  </body>
+</html>

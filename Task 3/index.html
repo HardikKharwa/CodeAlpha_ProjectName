@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <input class="display" type="text" id="display" readonly />
+
+      <div class="btn-conainter">
+        <button onclick="handleClick('C')">C</button>
+        <button onclick="handleClick('+/-')">+/-</button>
+        <button onclick="handleClick('%')">%</button>
+        <button class="operator-btn" onclick="handleClick('/')">/</button>
+
+        <button onclick="handleClick('7')">7</button>
+        <button onclick="handleClick('8')">8</button>
+        <button onclick="handleClick('9')">9</button>
+        <button class="operator-btn" onclick="handleClick('*')">*</button>
+
+        <button onclick="handleClick('4')">4</button>
+        <button onclick="handleClick('5')">5</button>
+        <button onclick="handleClick('6')">6</button>
+        <button class="operator-btn" onclick="handleClick('-')">-</button>
+
+        <button onclick="handleClick('1')">1</button>
+        <button onclick="handleClick('2')">2</button>
+        <button onclick="handleClick('3')">3</button>
+        <button class="operator-btn" onclick="handleClick('+')">+</button>
+
+        <button class="zero-btn" onclick="handleClick('0')">0</button>
+        <button onclick="handleClick('.')">.</button>
+        <button class="operator-btn" onclick="handleClick('=')">=</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

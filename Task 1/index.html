@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Image Gallery</h1>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="nature">Nature</button>
+      <button data-filter="city">City</button>
+      <button data-filter="people">People</button>
+    </div>
+
+    <div class="gallery"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="popup" id="popup">
+    <button class="nav prev">❮</button>
+    <img src="" class="selectedImage" />
+    <button class="nav next">❯</button>
+    <span class="close">✖</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
